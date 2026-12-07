@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Raizen Borrinaga">
+  <meta name="description" content="Request technical support for a campus computer, internet connection, software, or account. A one-page form for NUFV students, faculty, and staff.">
+  <title>NUFV IT Support | Submit a Support Request</title>
+
+  <meta name="theme-color" content="#384090">
+  <link rel="canonical" href="https://zennythecoder.github.io/campus-it-support/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="NUFV IT Support">
+  <meta property="og:url" content="https://zennythecoder.github.io/campus-it-support/">
+  <meta property="og:title" content="NUFV IT Support">
+  <meta property="og:description" content="Submit a request for help with a campus computer, internet, software, or account problem.">
+  <meta property="og:image" content="https://zennythecoder.github.io/campus-it-support/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="NUFV IT Support request page with the National University logo.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="NUFV IT Support">
+  <meta name="twitter:description" content="Submit a request for help with a campus technology problem.">
+  <meta name="twitter:image" content="https://zennythecoder.github.io/campus-it-support/og-image.png">
+
+  <link rel="icon" type="image/png" href="./favicon.png" sizes="64x64">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="NUFV IT Support home">
+        <img class="brand-logo" src="./NULogo.png" alt="" width="512" height="621">
+        <span class="brand-text">
+          <span class="brand-name">NUFV IT Support</span>
+          <span class="brand-tag">Student Help Desk</span>
+        </span>
+      </a>
+      <a class="header-link" href="#request">Submit a request</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="intro" aria-labelledby="intro-title">
+      <div class="container container-narrow">
+        <h1 id="intro-title">Get help with a campus technology problem.</h1>
+        <p class="intro-text">For students, faculty, and staff. Tell us what happened, choose a support date, and review your request summary.</p>
+      </div>
+    </section>
+
+    <section class="request" id="request" aria-label="Support request">
+      <div class="container container-narrow">
+        <div class="card form-shell" id="form-shell">
+          <header class="form-header">
+            <p class="eyebrow">Support request</p>
+            <h2 id="request-title">Submit a Support Request</h2>
+            <p>Complete the fields below. Required fields are marked <span class="required" aria-hidden="true">*</span>.</p>
+          </header>
+
+          <div class="form-status" id="form-status" role="alert" aria-live="assertive" hidden></div>
+
+          <form class="support-form" id="support-form" novalidate>
+            <div class="name-stack">
+              <div class="field">
+                <label for="lastName">Last name <span class="required" aria-hidden="true">*</span></label>
+                <input type="text" id="lastName" name="lastName" autocomplete="family-name" required aria-required="true" aria-describedby="lastName-error">
+                <p class="field-error" id="lastName-error" hidden></p>
+              </div>
+
+              <div class="field">
+                <label for="firstName">First name <span class="required" aria-hidden="true">*</span></label>
+                <input type="text" id="firstName" name="firstName" autocomplete="given-name" required aria-required="true" aria-describedby="firstName-error">
+                <p class="field-error" id="firstName-error" hidden></p>
+              </div>
+
+              <div class="field">
+                <label for="middleInitial">Middle initial</label>
+                <input type="text" id="middleInitial" name="middleInitial" autocomplete="additional-name" maxlength="1" autocapitalize="characters" aria-describedby="middleInitial-error">
+                <p class="field-error" id="middleInitial-error" hidden></p>
+              </div>
+            </div>
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="studentId">Student / Employee ID <span class="required" aria-hidden="true">*</span></label>
+                <input type="text" id="studentId" name="studentId" autocomplete="off" placeholder="e.g. 2026-00123" required aria-required="true" aria-describedby="studentId-error">
+                <p class="field-error" id="studentId-error" hidden></p>
+              </div>
+
+              <div class="field">
+                <label for="email">Email address <span class="required" aria-hidden="true">*</span></label>
+                <input type="email" id="email" name="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required aria-required="true" aria-describedby="email-error">
+                <p class="field-error" id="email-error" hidden></p>
+              </div>
+
+              <div class="field">
+                <label for="userType">User type <span class="required" aria-hidden="true">*</span></label>
+                <select id="userType" name="userType" required aria-required="true" aria-describedby="userType-error">
+                  <option value="">Select user type</option>
+                  <option value="Student">Student</option>
+                  <option value="Faculty">Faculty</option>
+                  <option value="Staff">Staff</option>
+                </select>
+                <p class="field-error" id="userType-error" hidden></p>
+              </div>
+
+              <div class="field">
+                <label for="problemCategory">Problem category <span class="required" aria-hidden="true">*</span></label>
+                <select id="problemCategory" name="problemCategory" required aria-required="true" aria-describedby="problemCategory-error">
+                  <option value="">Select a category</option>
+                  <option value="Computer">Computer</option>
+                  <option value="Internet &amp; Network">Internet &amp; Network</option>
+                  <option value="Software">Software</option>
+                  <option value="Account &amp; Access">Account &amp; Access</option>
+                  <option value="Other">Other</option>
+                </select>
+                <p class="field-error" id="problemCategory-error" hidden></p>
+              </div>
+
+              <div class="field">
+                <label for="deviceName">Device name <span class="required" aria-hidden="true">*</span></label>
+                <input type="text" id="deviceName" name="deviceName" autocomplete="off" placeholder="e.g. Library PC 12" required aria-required="true" aria-describedby="deviceName-error">
+                <p class="field-error" id="deviceName-error" hidden></p>
+              </div>
+
+              <div class="field">
+                <label for="preferredDate">Preferred support date <span class="required" aria-hidden="true">*</span></label>
+                <input type="date" id="preferredDate" name="preferredDate" required aria-required="true" aria-describedby="preferredDate-hint preferredDate-error">
+                <p class="field-hint" id="preferredDate-hint">Support is available Monday to Saturday.</p>
+                <p class="field-error" id="preferredDate-error" hidden></p>
+              </div>
+
+              <div class="field field-full">
+                <label for="description">Problem description <span class="required" aria-hidden="true">*</span></label>
+                <textarea id="description" name="description" rows="5" minlength="20" maxlength="500" required aria-required="true" aria-describedby="description-hint description-error"></textarea>
+                <p class="field-hint" id="description-hint">At least 20 characters. Include any error message you saw.</p>
+                <p class="field-error" id="description-error" hidden></p>
+              </div>
+            </div>
+
+            <div class="form-footer">
+              <button class="button" id="submit-button" type="submit">
+                <span class="button-spinner" id="button-spinner" aria-hidden="true" hidden></span>
+                <span id="submit-label">Submit Support Request</span>
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <section class="card confirmation" id="confirmation" aria-labelledby="confirmation-title" aria-live="polite" aria-atomic="true" hidden>
+          <div class="confirmation-heading">
+            <span class="confirmation-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 6 9 17l-5-5"/>
+              </svg>
+            </span>
+            <div>
+              <p class="eyebrow success">Request recorded</p>
+              <h2 id="confirmation-title" tabindex="-1">Thank you, <span id="confirmation-first-name"></span>.</h2>
+            </div>
+          </div>
+
+          <p class="confirmation-text">Your request details are summarized below. Keep the reference number for your records.</p>
+
+          <div class="ticket-reference">
+            <span>Reference number</span>
+            <strong id="ticket-reference">ITS-0000-0000</strong>
+          </div>
+
+          <dl class="request-summary">
+            <div class="summary-item">
+              <dt>Name</dt>
+              <dd id="summary-name"></dd>
+            </div>
+            <div class="summary-item">
+              <dt>Student / Employee ID</dt>
+              <dd id="summary-id"></dd>
+            </div>
+            <div class="summary-item">
+              <dt>Email address</dt>
+              <dd id="summary-email"></dd>
+            </div>
+            <div class="summary-item">
+              <dt>User type</dt>
+              <dd id="summary-user-type"></dd>
+            </div>
+            <div class="summary-item">
+              <dt>Problem category</dt>
+              <dd id="summary-category"></dd>
+            </div>
+            <div class="summary-item">
+              <dt>Device name</dt>
+              <dd id="summary-device"></dd>
+            </div>
+            <div class="summary-item">
+              <dt>Preferred support date</dt>
+              <dd id="summary-date"></dd>
+            </div>
+            <div class="summary-item summary-item-full">
+              <dt>Problem description</dt>
+              <dd id="summary-description"></dd>
+            </div>
+          </dl>
+
+          <div class="confirmation-actions">
+            <button class="button button-secondary" id="new-request" type="button">Submit another request</button>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img class="footer-logo" src="./NULogo.png" alt="" width="512" height="621">
+        <div>
+          <p class="footer-name">NUFV IT Support</p>
+          <p class="footer-meta">Web Programming Laboratory Activity 3 &middot; <span id="current-year"></span></p>
+        </div>
+      </div>
+      <nav class="footer-links" aria-label="National University links">
+        <a href="https://www.nu.edu.ph" target="_blank" rel="noopener noreferrer">NU website</a>
+        <a href="https://www.facebook.com/NationalUniversityPhilippines" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a href="https://instagram.com/NationalUPH" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
